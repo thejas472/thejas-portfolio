@@ -711,6 +711,31 @@
     <div class="project-item border-b">
       <div>
         <div class="project-badge-row font-mono">
+          <span class="badge-status">• Research Paper Reproduction</span>
+        </div>
+        <h2 class="project-heading">LM-Nav: Language-Guided Robot Navigation in Simulation (ROS2)</h2>
+        <p class="project-summary">
+          Independent re-implementation of LM-Nav (Shah et al., CoRL 2022) on a simulated TurtleBot 4. An instruction such as "go to the stop sign, then the pine tree" is parsed into landmarks, CLIP finds them in the robot's photo memory, and the paper's graph-search algorithm plans the shortest walk that visits them in order. Nav2 then drives it. Results: 17/20 instructions planned correctly, 4/5 executed end to end in Gazebo, and up to 8.7× shorter routes than the baseline when a landmark appears twice.
+        </p>
+        <div class="project-tags font-mono">
+          <span class="tag-mono">ROS2</span>
+          <span class="tag-mono">Nav2</span>
+          <span class="tag-mono">Gazebo</span>
+          <span class="tag-mono">CLIP</span>
+          <span class="tag-mono">PyTorch</span>
+          <span class="tag-mono">SLAM</span>
+          <span class="tag-mono">Graph Search</span>
+          <span class="tag-mono">Python</span>
+        </div>
+      </div>
+      <div class="project-side font-mono">
+        <a class="repo-link" href="https://github.com/thejas472/lmnav-sim" target="_blank" rel="noopener">VIEW REPOSITORY ↗</a>
+      </div>
+    </div>
+
+    <div class="project-item border-b">
+      <div>
+        <div class="project-badge-row font-mono">
           <span class="badge-status">• Manipulation System</span>
         </div>
         <h2 class="project-heading">4-DOF Robotic Arm with MoveIt2</h2>
